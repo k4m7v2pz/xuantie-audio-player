@@ -26,8 +26,8 @@ logs/
 temp/
 
 # 敏感凭据（本地配置/连接信息，严禁入库；README 反向忽略，保证 clone 后目录存在）
-secrets/*
-!secrets/README.md
+**/secrets/*
+!**/secrets/README.md
 **/secrets.json
 .env
 .env.local
